@@ -1,0 +1,14 @@
+{
+  "name": "bingo-online",
+  "version": "1.0.0",
+  "description": "Two-player online Bingo. Zero dependencies: Node.js server + browser client.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/simulate.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
